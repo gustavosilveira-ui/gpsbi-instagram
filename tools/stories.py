@@ -215,6 +215,13 @@ SEMANAS["2026-11-30"] = {
     '</div><p>Bom fim de semana! 👋</p>'),
 }
 
+SEMANAS["2026-11-27_teste"] = {
+  "2026-11-27_story-segunda": ("Segunda no feed",
+    '<div class=bar></div><h1>Vendeu bem e o caixa <em>não&nbsp;acompanhou?</em></h1>'
+    '<p style="font-size:46px">Segunda, às 10h, tem post novo explicando o <b>porquê.</b></p>'
+    '<p>Ativa as notificações do @gps.bi para não perder 🔔</p>'),
+}
+
 SEMANAS["vagas-2026-11-09"] = {
   "2026-11-09_story-vaga-faturamento": ("Estamos contratando",
     '<div class=bar></div><h1>Bora fazer o fiscal <em>girar?</em></h1>'

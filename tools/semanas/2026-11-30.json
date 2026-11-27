@@ -1,0 +1,44 @@
+[
+ {
+  "file": "2026-11-30_quatro-momentos",
+  "tag": "Gestão financeira",
+  "theme": "light",
+  "body": "<div class=bar></div><h1>Vendeu bem e o caixa <em>não&nbsp;acompanhou?</em></h1><p>O dinheiro passa por <b>4 momentos</b>: pedido, faturamento, vencimento e recebimento.</p><p>Só o último paga salário e fornecedor. Vender a prazo e pagar à vista é <b>descompasso de&nbsp;prazo</b>, não falta de&nbsp;venda.</p>"
+ },
+ {
+  "file": "2026-12-02_dezembro-1",
+  "tag": "BI na prática",
+  "foot": "arraste <span class=swipe>→</span>",
+  "body": "<div class=bar></div><h1>13º, férias e janeiro: seu caixa <em>aguenta?</em></h1><p>Dezembro é o mês em que mais sai dinheiro de uma vez. <b>Três perguntas</b> para responder&nbsp;hoje.</p>"
+ },
+ {
+  "file": "2026-12-02_dezembro-2",
+  "tag": "Pergunta 1",
+  "foot": "arraste <span class=swipe>→</span>",
+  "body": "<div class=num>01</div><h2>Quanto sai <em>a mais</em> em&nbsp;dezembro?</h2><div class=\"chart\"><div class=vbars><i class=\"\" style=\"--h:52%\" data-l=\"out\" data-v=\"R$ 80k\"></i><i class=\"\" style=\"--h:54%\" data-l=\"nov\" data-v=\"R$ 82k\"></i><i class=\"hl\" style=\"--h:92%\" data-l=\"dez\" data-v=\"R$ 140k\"></i><i class=\"\" style=\"--h:66%\" data-l=\"jan\" data-v=\"R$ 100k\"></i></div></div><div class=note>Dados ilustrativos</div>"
+ },
+ {
+  "file": "2026-12-02_dezembro-3",
+  "tag": "Pergunta 2",
+  "foot": "arraste <span class=swipe>→</span>",
+  "body": "<div class=num>02</div><h2>Em que semana o caixa fica <em>mais&nbsp;baixo?</em></h2><div class=chart><svg viewBox=\"0 0 804 340\"><line x1=\"0\" x2=\"804\" y1=\"253\" y2=\"253\" stroke=\"#FF8A7A\" stroke-width=\"2\" stroke-dasharray=\"8 8\"/><text x=\"798\" y=\"241\" text-anchor=\"end\" font-size=\"22\" fill=\"#FF8A7A\" font-family=\"Inter\">saldo zero</text><polygon points=\"10,290 10,64 141,103 271,152 402,214 533,266 663,224 794,188 794,290\" fill=\"rgba(54,226,201,.12)\"/><polyline points=\"10,64 141,103 271,152 402,214 533,266 663,224 794,188\" fill=\"none\" stroke=\"#36E2C9\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"10\" cy=\"64\" r=\"6\" fill=\"#36E2C9\"/><circle cx=\"141\" cy=\"103\" r=\"6\" fill=\"#36E2C9\"/><circle cx=\"271\" cy=\"152\" r=\"6\" fill=\"#36E2C9\"/><circle cx=\"402\" cy=\"214\" r=\"6\" fill=\"#36E2C9\"/><circle cx=\"533\" cy=\"266\" r=\"6\" fill=\"#36E2C9\"/><circle cx=\"663\" cy=\"224\" r=\"6\" fill=\"#36E2C9\"/><circle cx=\"794\" cy=\"188\" r=\"9\" fill=\"#36E2C9\"/><text x=\"790\" y=\"168\" text-anchor=\"end\" font-size=\"28\" font-weight=\"700\" fill=\"#F6F9FC\" font-family=\"Inter\">R$ 20k</text><text x=\"10\" y=\"328\" text-anchor=\"start\" font-size=\"22\" fill=\"rgba(246,249,252,.62)\" font-family=\"Inter\">hoje</text><text x=\"271\" y=\"328\" text-anchor=\"middle\" font-size=\"22\" fill=\"rgba(246,249,252,.62)\" font-family=\"Inter\">15/dez</text><text x=\"533\" y=\"328\" text-anchor=\"middle\" font-size=\"22\" fill=\"rgba(246,249,252,.62)\" font-family=\"Inter\">5/jan</text><text x=\"794\" y=\"328\" text-anchor=\"end\" font-size=\"22\" fill=\"rgba(246,249,252,.62)\" font-family=\"Inter\">30/jan</text></svg></div><div class=note>Dados ilustrativos</div>"
+ },
+ {
+  "file": "2026-12-02_dezembro-4",
+  "tag": "Pergunta 3",
+  "foot": "arraste <span class=swipe>→</span>",
+  "body": "<div class=num>03</div><h2>O que <em>vence</em> em&nbsp;janeiro?</h2><div class=\"chart hbars\"><div class=row><span class=l>Impostos</span><span class=t><i class=\"hl\" style=\"--w:88%\"></i></span><span class=v>R$ 18k</span></div><div class=row><span class=l>Férias</span><span class=t><i class=\"\" style=\"--w:60%\"></i></span><span class=v>R$ 12k</span></div><div class=row><span class=l>Fornecedores</span><span class=t><i class=\"\" style=\"--w:45%\"></i></span><span class=v>R$ 9k</span></div><div class=row><span class=l>IPTU</span><span class=t><i class=\"\" style=\"--w:25%\"></i></span><span class=v>R$ 5k</span></div></div><div class=note>Dados ilustrativos</div>"
+ },
+ {
+  "file": "2026-12-02_dezembro-5",
+  "tag": "Próximo passo",
+  "theme": "light",
+  "body": "<div class=bar></div><h1>Seu caixa de janeiro já está <em>no&nbsp;papel?</em></h1><p>A Gpsbi projeta o caixa <b>semana a semana</b> para você decidir antes do aperto, não&nbsp;depois.</p><div><span class=pill>Fale com a gente · link na bio</span></div>"
+ },
+ {
+  "file": "2026-12-04_caixa-da-familia",
+  "tag": "Visão do fundador",
+  "theme": "quote",
+  "body": "<h1>O primeiro painel que eu fiz foi o do <em>caixa da minha&nbsp;família.</em></h1><p>Foi ali que eu aprendi: <b>clareza diminui o medo.</b> É isso que a gente leva para cada empresa que&nbsp;acompanha.</p><div class=sign><b>Gustavo Silveira</b><span>fundador da Gpsbi</span></div>"
+ }
+]

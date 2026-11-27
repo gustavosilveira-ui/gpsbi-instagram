@@ -184,6 +184,37 @@ SEMANAS["2026-11-02"] = {
     '</div><p>Bom fim de semana! 👋</p>'),
 }
 
+SEMANAS["2026-11-30"] = {
+  "2026-11-30_story-dica": ("Dica rápida",
+    '<div class=bar></div><h1>Separe as vendas de novembro em <em>duas&nbsp;colunas.</em></h1>'
+    '<p style="font-size:46px"><b>Já entrou na conta</b> e <b>ainda vai&nbsp;vencer.</b></p>'
+    '<p>Compare com o que você paga nas próximas 4 semanas. Esse retrato mostra se dezembro vai ser tranquilo ou&nbsp;apertado.</p>'),
+  "2026-12-01_story-mito-1": ("Mito ou verdade?",
+    '<div class=bar></div><h1>"Fechou a venda? Então o dinheiro <em>já&nbsp;é&nbsp;seu.</em>"</h1>'
+    '<p style="font-size:46px;margin-top:80px"><b>Mito ou verdade?</b></p><p>A resposta sai hoje às 18h 👀</p>'),
+  "2026-12-01_story-mito-2": ("Resposta",
+    '<div class=big style="font-size:150px;margin:0 0 30px">MITO.</div>'
+    '<h2>Pedido é <em>promessa.</em> Dinheiro é o que entra na&nbsp;conta.</h2>'
+    '<p>Entre a venda e o recebimento ainda vêm a nota, o prazo e o risco de atraso. <b>O caixa só conta o que já&nbsp;entrou.</b></p>'),
+  "2026-12-02_story-post-novo": ("Post novo no feed",
+    '<h2>13º, férias e janeiro: seu caixa <em>aguenta?</em></h2>'
+    + '<div style="text-align:center">' + img("posts/2026-12/2026-12-02_dezembro-1.png", 560) + '</div>'
+    '<p style="text-align:center">Toca no perfil e arrasta o carrossel ➡️</p>'),
+  "2026-12-03_story-termo": ("Termo da semana",
+    '<div class=bar></div><h1>Capital de <em>giro</em></h1>'
+    '<p style="font-size:42px">O dinheiro que a empresa precisa ter para <b>pagar antes de&nbsp;receber.</b></p>'
+    '<p>Quanto maior o prazo que você dá ao cliente e menor o que recebe do fornecedor, mais capital de giro a operação&nbsp;consome.</p>'),
+  "2026-12-04_story-reflexao": ("Reflexão",
+    '<h1 style="font-size:84px">Clareza não elimina o problema. <em>Mas tira o&nbsp;susto.</em></h1>'
+    '<div class=sign><b>Gustavo Silveira</b><span>fundador da Gpsbi</span></div>'),
+  "2026-12-05_story-resumo": ("Resumo da semana",
+    '<div class=bar></div><h1>Perdeu algum? <em>Tá no feed.</em></h1><div style="margin-top:56px">'
+    '<div class=item><div class=ic>1</div><div><h3>Vendeu bem e o caixa não&nbsp;acompanhou?</h3><p>Os 4 momentos do dinheiro</p></div></div>'
+    '<div class=item><div class=ic>2</div><div><h3>13º, férias e janeiro: seu caixa&nbsp;aguenta?</h3><p>Projeção de caixa</p></div></div>'
+    '<div class=item><div class=ic>3</div><div><h3>O painel do caixa da minha&nbsp;família</h3><p>Visão do fundador</p></div></div>'
+    '</div><p>Bom fim de semana! 👋</p>'),
+}
+
 SEMANAS["vagas-2026-11-09"] = {
   "2026-11-09_story-vaga-faturamento": ("Estamos contratando",
     '<div class=bar></div><h1>Bora fazer o fiscal <em>girar?</em></h1>'

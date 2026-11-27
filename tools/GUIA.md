@@ -2,23 +2,23 @@
 
 ## Rotina semanal
 - 3 posts por semana: **segunda, quarta e sexta, às 10h** (America/Sao_Paulo). São os melhores horários do perfil segundo o Metricool.
-- Os posts sempre entram no Metricool como **rascunho** (`draft: true`). O Gustavo revisa e agenda. Nunca publicar direto.
-- Metricool: brandId `7177912`, rede `instagram`, tipo `POST`.
-- As imagens vão por link raw público: `https://raw.githubusercontent.com/gustavosilveira-ui/gpsbi-instagram/main/posts/AAAA-MM/arquivo.png`
+- **Publicação automática (desde 27/11/2026, sem Metricool):** a fila fica no Supabase gpsbi-contaazul, tabela `instagram.posts`, e a função `instagram-publicar` publica pela API oficial da Meta. Só entra na fila com status `aprovado` depois do "aprovado" do Gustavo para AQUELE lote. Nunca aprovar sozinho.
+- A API só aceita JPEG: depois de gerar as artes, rodar `python tools/jpg.py posts/AAAA-MM` e commitar a pasta `jpg/`. Link usado na fila: `https://raw.githubusercontent.com/gustavosilveira-ui/gpsbi-instagram/main/jpg/AAAA-MM/arquivo.jpg`.
+- Este repositório precisa continuar **público** (a Meta baixa as imagens por esse link). Por isso: nada de cliente aqui sem autorização por escrito.
 - Sempre preencher `mediaAltText` (um por imagem).
 
 ## Pilares
 - **Segunda, gestão financeira na prática:** fluxo de caixa, DRE, margem, capital de giro, inadimplência, precificação. Card único.
 - **Quarta, BI e dados:** carrossel de 4 a 6 telas. Como um dashboard responde uma pergunta de negócio. Dados sempre fictícios.
-- **Sexta, autoridade e bastidores:** visão do fundador, erros comuns vistos nos projetos (sem nomes), como a GPSBI trabalha. Assinado "— Gustavo Silveira, fundador da GPSBI".
+- **Sexta, autoridade e bastidores:** visão do fundador, erros comuns vistos nos projetos (sem nomes), como a Gpsbi trabalha. Assinado "— Gustavo Silveira, fundador da Gpsbi".
 
 ## Regras (inegociáveis)
 - Nenhum nome, dado, número ou print de cliente sem autorização por escrito.
-- Não inventar estatísticas de mercado nem números "da GPSBI". Usar exemplos claramente ilustrativos.
+- Não inventar estatísticas de mercado nem números "da Gpsbi". Usar exemplos claramente ilustrativos.
 - Omie: falar "integração homologada", nunca "parceria".
 - Não prometer resultado financeiro.
 - Tom: direto, próximo, dono de PME como público. Português do Brasil. Frases curtas. No máximo 2–3 emojis por legenda.
-- Legenda: gancho na 1ª linha, desenvolvimento curto, CTA (comentar, arrastar ou "link na bio"), de 5 a 7 hashtags, sempre incluindo #GPSBI.
+- Legenda: gancho na 1ª linha, desenvolvimento curto, CTA (comentar, arrastar ou "link na bio"), de 5 a 7 hashtags, sempre incluindo #Gpsbi.
 
 ## Arte
 - Gerador: `python3 tools/render.py tools/semanas/AAAA-MM-DD.json` (AAAA-MM-DD = segunda da semana). Leia o docstring de tools/render.py e use tools/semanas/_build.py como modelo (ele tem helpers de gráfico de linha, barras verticais e ranking).

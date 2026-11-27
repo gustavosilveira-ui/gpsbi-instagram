@@ -1,7 +1,8 @@
 # Guia editorial — Instagram @gps.bi
 
 ## Rotina semanal
-- 3 posts por semana: **segunda, quarta e sexta, às 10h** (America/Sao_Paulo). São os melhores horários do perfil segundo o Metricool.
+- 3 posts por semana. **Teste a partir de 07/12/2026 (4 semanas): segunda, terça e quinta às 18h** (Insights do Instagram: seguidores mais ativos seg/ter/qui 18–21h). Até 05/12/2026: segunda, quarta e sexta às 10h.
+- Stories no começo da noite; sábado 11h resumo; **domingo 19h story "prepare a semana"** (teste).
 - **Publicação automática (desde 27/11/2026, sem Metricool):** a fila fica no Supabase gpsbi-contaazul, tabela `instagram.posts`, e a função `instagram-publicar` publica pela API oficial da Meta. Só entra na fila com status `aprovado` depois do "aprovado" do Gustavo para AQUELE lote. Nunca aprovar sozinho.
 - A API só aceita JPEG: depois de gerar as artes, rodar `python tools/jpg.py posts/AAAA-MM` e commitar a pasta `jpg/`. Link usado na fila: `https://raw.githubusercontent.com/gustavosilveira-ui/gpsbi-instagram/main/jpg/AAAA-MM/arquivo.jpg`.
 - Este repositório precisa continuar **público** (a Meta baixa as imagens por esse link). Por isso: nada de cliente aqui sem autorização por escrito.
